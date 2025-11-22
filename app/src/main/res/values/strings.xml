@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Laboratonay_Android_3</string>
+    <string name="king_message_text">Royal Decree!\n Dear Ivan\nHis Majesty the King\nInvites you to a great feast !\n Come to the castle before sunset,\notherwise , you risk losing your head!</string>
+    <string name="from_king_arthur">From King Arthur</string>
+</resources>
